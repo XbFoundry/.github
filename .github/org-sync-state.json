@@ -7,6 +7,26 @@
       "sha": "0b364513353fb5e5ebc5ba4e7e76c987229b28c0",
       "permissions": "100644"
     },
+    ".github/FUNDING.yml": {
+      "mode": "sync",
+      "sha": "8f79386da18b137f88cc7f2b088c84e78068c305",
+      "permissions": "100644"
+    },
+    ".github/ISSUE_TEMPLATE/bug-report.yml": {
+      "mode": "sync",
+      "sha": "b9749ffaaee1464397932fbcfd21c38c00921e69",
+      "permissions": "100644"
+    },
+    ".github/ISSUE_TEMPLATE/config.yml": {
+      "mode": "sync",
+      "sha": "50d9f85fa31957e184aa815e213e926f11062fe9",
+      "permissions": "100644"
+    },
+    ".github/pull_request_template.md": {
+      "mode": "sync",
+      "sha": "7082669c2d17ca99b5cda9f70a30d7a098828d61",
+      "permissions": "100644"
+    },
     ".github/semantic.yml": {
       "mode": "sync",
       "sha": "92d97a741e8c6f2de6258df8bd25a4e32e274b51",
@@ -27,9 +47,29 @@
       "sha": "83a8bf0617b59cdb96245bac71232aabbb620d14",
       "permissions": "100644"
     },
+    "CODE_OF_CONDUCT.md": {
+      "mode": "sync",
+      "sha": "4885bee942aaf0a66236299e35713699b41e701e",
+      "permissions": "100644"
+    },
+    "CONTRIBUTING.md": {
+      "mode": "sync",
+      "sha": "1d56c2ea083869aba49032d1a9d314d20db296fc",
+      "permissions": "100644"
+    },
     "renovate.json": {
       "mode": "sync",
       "sha": "11ebb7e879d8a91d648d1b1b8c19395896331669",
+      "permissions": "100644"
+    },
+    "SECURITY.md": {
+      "mode": "sync",
+      "sha": "2739a9e3eeee59be61c040d803938e2f968e10f3",
+      "permissions": "100644"
+    },
+    "SUPPORT.md": {
+      "mode": "sync",
+      "sha": "0d036bb09b0060eccec738f2b4b999d5a4bdd725",
       "permissions": "100644"
     }
   }
