@@ -54,7 +54,7 @@
     },
     "CONTRIBUTING.md": {
       "mode": "sync",
-      "sha": "1d56c2ea083869aba49032d1a9d314d20db296fc",
+      "sha": "1c9c8f16813cb986d45b71b08039367ea4f40299",
       "permissions": "100644"
     },
     "renovate.json": {
