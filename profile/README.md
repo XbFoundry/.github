@@ -5,18 +5,17 @@
     width="256"
   />
   <h1 align="center">XbFoundry</h1>
-  <p>Open-source SDKs, packages, and tools for Xbox homebrew.</p>
+  <h4 align="center">Open-source SDKs, packages, and tools for Xbox homebrew.</h4>
 </div>
 
 XbFoundry starts with the original Xbox. The goal is to make it easier to build homebrew and share the
 libraries it depends on.
 
-## Initial focus
+## Projects
 
-| Work                   | Goal                                                                                                            |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------- |
-| **nxdk fork**          | Modernize a fork of [XboxDev/nxdk](https://github.com/XboxDev/nxdk), the open-source SDK for the original Xbox. |
-| **Package repository** | Make ported libraries easy to install and update with pacman-style packages.                                    |
+| Repository                                | Purpose                               | Status |
+| ----------------------------------------- | ------------------------------------- | ------ |
+| [xbdk](https://github.com/XbFoundry/xbdk) | Open-source SDK for the original Xbox | Active |
 
 ## Future directions
 
@@ -25,3 +24,26 @@ libraries it depends on.
   as a reference.
 
 [Browse XbFoundry repositories](https://github.com/orgs/XbFoundry/repositories) for project updates.
+
+---
+
+<div align="center">
+  <p>
+    A&nbsp;
+    <sup><a href="https://app.lizardbyte.dev/"><img
+        src="https://raw.githubusercontent.com/LizardByte/.github/refs/heads/master/branding/logos/logo-wordmark-horizontal.svg"
+        alt="LizardByte"
+        width="132"
+        height="32"
+        align="middle"
+    /></a></sup>
+    &nbsp;project
+  </p>
+  <p>
+    <sub>
+      <a href="https://app.lizardbyte.dev/">Explore Projects</a>
+      &nbsp;·&nbsp;
+      <a href="https://app.lizardbyte.dev/support">Get Support</a>
+    </sub>
+  </p>
+</div>
